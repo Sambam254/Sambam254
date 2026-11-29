@@ -28,7 +28,7 @@ Phases 0, 1 and 2 complete, plus SEO, Google Business Profile and Search Console
 * Phase 7: full testing, accessibility review, production approval.
 
 ## Blockers and owner actions
-* Fresha: Reiki training durations show 1 hour (Level 1 & 2 description says two days). Fresha location email is onestoptherapyshop@outlook.com, website uses gmail.
+* Resolved 29 Nov: Fresha is used only for payment for Reiki training (course runs two days; Fresha 1 hour duration is intentional). Fresha keeps the outlook email; website and Google keep gmail.
 * Pre merge checks in `docs/REDESIGN-REPORT.md` section 5 (career testimonials, Fresha address). Commissioner claims removed 29 Nov; Vampire Facial confirmed non invasive by owner.
 
 ## Testing (last batch, 29 Nov)
