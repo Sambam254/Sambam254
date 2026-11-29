@@ -143,7 +143,7 @@ window.OSTS = {
 
   /* ---------- PREPAID PACKAGES (sold on Fresha) ---------- */
   packages: [
-    { name: "VIP 60", includes: "5 × 60 minute Relaxation Massage", price: "$300", link: "packages" }
+    { name: "VIP 60", includes: "5 × 60 minute Relaxation Massage", price: "$320", link: "packages" }
   ],
 
   /* ---------- ETSY PRODUCTS ----------
