@@ -22,7 +22,7 @@ Phases 0, 1 and 2 complete. Next: **Phase 3, Existing Asset Commercialization.**
 ## Blockers and owner actions
 * Add "Holistic Coaching & Energy Healing" (90 min, $150) as a Fresha service, then paste its link into `config.js` → `flagship.bookingUrl`. Until then, bookings arrive by request form.
 * Confirm founder bio wording on the homepage (`index.html`, `#founder`).
-* Pre merge checks in `docs/REDESIGN-REPORT.md` section 5 (career testimonials, commissioner claim, Vampire Facial scope, Fresha address).
+* Pre merge checks in `docs/REDESIGN-REPORT.md` section 5 (career testimonials, Fresha address). Commissioner claims removed 29 Nov; Vampire Facial confirmed non invasive by owner.
 * Book purchase links for Holistic Kids titles.
 
 ## Testing (last batch, 29 Nov)

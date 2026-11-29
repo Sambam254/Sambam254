@@ -99,7 +99,7 @@ window.OSTS = {
     { category: "facials", name: "Express Facial", duration: "30 min", price: "$55",
       desc: "A quick refresh for your skin when time is short." },
     { category: "facials", name: "Vampire Facial (PLLA Infusion)", duration: "75 min", price: "$130",
-      desc: "An advanced facial treatment. Please ask about suitability before booking." },
+      desc: "A non invasive advanced facial treatment. Ask about suitability for your skin when you book." },
     { category: "facials", name: "Booty Facial", duration: "60 min", price: "$85",
       desc: "A cleansing, exfoliating and hydrating skin treatment for the body." },
 
