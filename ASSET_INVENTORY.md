@@ -3,7 +3,9 @@
 ## Purchasing pathways
 | Offer | Checkout | Link / location |
 |---|---|---|
-| Holistic Coaching & Energy Healing | Fresha once the service is added (owner action). Until then: request form on `/holistic-coaching/` | `config.js` → `flagship.bookingUrl` |
+| Holistic Coaching & Energy Healing (90 min, $150 + tax) | Fresha | https://l.fresha.com/064dty916 (`config.js` → `flagship.bookingUrl`) |
+| When My Feelings Go RED: Colouring & Self Soothing Activity Book (paperback, $14.99) | Amazon | https://www.amazon.ca/dp/B0HPZCN8ND · sample https://read.amazon.ca/sample/B0HPZCN8ND?clientId=share |
+| When Goodbyes Feel Hard (Holistic Kids Book 1, Kindle, $5.99) | Amazon | https://www.amazon.ca/dp/B0HQ1R68H1 |
 | Spa treatments | Fresha | https://www.fresha.com/a/one-stop-therapy-shop-oshawa-102-ritson-road-south-0re1cnhn/booking?allOffer=true |
 | Packages (VIP 60: 5 × 60 min massage, $300) | Fresha | `/packages` on the Fresha venue URL |
 | Gift cards | Fresha | `/gifts` on the Fresha venue URL |
@@ -25,7 +27,8 @@
 * Crown logo files: `assets/osts-hero-logo.png`, `assets/osts-circle-logo.png`.
 * Founder photo: `assets/samantha-russell.jpg`.
 * Holistic Kids characters: Pip the Bunny, Moss the Turtle, Lumi the Bee, Sunny the Bird (artwork files not yet in repo).
-* Books (status unconfirmed): When My Feelings Go RED, Calm Colouring Book, When Goodbyes Feel Hard.
+* Books: When My Feelings Go RED (paperback, published Nov 2026) and When Goodbyes Feel Hard (Kindle). Calm Colouring Book unconfirmed, shown as Coming soon.
+* YouTube: https://www.youtube.com/@onestoptherapyshop9852 · Pip's Brave Heart Adventures Episode 1 (https://youtu.be/7xyz7lXyviI), embedded on Holistic Kids.
 * `assets/wellness-holistic-image.png` is AI generated. Not used as a studio photo.
 
 ## Source files in owner's Google Drive (not in repo)

@@ -32,6 +32,7 @@ window.OSTS = {
     social: {
       instagram: "",   // Add full URL, for example "https://www.instagram.com/yourhandle"
       tiktok: "",
+      youtube: "https://www.youtube.com/@onestoptherapyshop9852",
       facebook: "",
       linkedin: "https://www.linkedin.com/in/samanthar-russell",
       etsy: "https://www.etsy.com/ca/shop/onestoptherapyshop"
@@ -46,7 +47,7 @@ window.OSTS = {
     duration: "90 minutes",
     price: "$150",
     priceNote: "CAD plus applicable taxes",
-    bookingUrl: "",
+    bookingUrl: "https://l.fresha.com/064dty916",
     page: "/holistic-coaching/"
   },
 
@@ -223,7 +224,7 @@ window.OSTS = {
     { collection: "moms", type: "Journals & Workbooks", name: "30 Day Glow Up Challenge Workbook (Digital)", price: "$22.22", digital: true,
       url: "https://www.etsy.com/ca/listing/1661062859", image: "https://i.etsystatic.com/33782962/r/il/31870b/5686995570/il_570xN.5686995570_toxs.jpg",
       desc: "Daily self care planner and positive mindset guide." },
-    { collection: "moms", type: "Journals & Workbooks", name: "Mindful Colouring Pages (Digital)", price: "$2.22", digital: true,
+    { collection: "moms", type: "Journals & Workbooks", name: "Adult Colouring Pages for Mindfulness (Digital)", price: "$2.22", digital: true, featured: true,
       url: "https://www.etsy.com/ca/listing/1330840794", image: "https://i.etsystatic.com/33782962/r/il/d10bbe/4385968149/il_570xN.4385968149_374a.jpg",
       desc: "Printable relaxation colouring pages for adults and teens." },
     { collection: "moms", type: "Home & Ritual", name: "Full Moon Ritual Candle", price: "$33.00",
@@ -248,10 +249,19 @@ window.OSTS = {
     ],
     // status: available | coming-soon. Add buyUrl when a book is for sale.
     books: [
-      { name: "When My Feelings Go RED", status: "coming-soon", buyUrl: "", desc: "The Pip & Friends story about big feelings, pausing and finding calm." },
-      { name: "Calm Colouring Book", status: "coming-soon", buyUrl: "", desc: "Calming colouring pages for little hands." },
-      { name: "When Goodbyes Feel Hard", status: "coming-soon", buyUrl: "", desc: "A gentle story for children navigating goodbyes and change." }
+      { name: "When My Feelings Go RED: Colouring & Self Soothing Activity Book", status: "available",
+        format: "Paperback · 36 pages · Ages 4 to 10", price: "$14.99",
+        buyUrl: "https://www.amazon.ca/dp/B0HPZCN8ND", buyLabel: "Buy on Amazon",
+        sampleUrl: "https://read.amazon.ca/sample/B0HPZCN8ND?clientId=share",
+        desc: "Colouring pages, drawing prompts and gentle choices with Pip, Lumi, Moss and Sunny, plus pages for grown ups." },
+      { name: "When Goodbyes Feel Hard: A Little Story for Big Feelings", status: "available",
+        format: "Kindle eBook · Holistic Kids Book 1 · Ages 4 to 10", price: "$5.99",
+        buyUrl: "https://www.amazon.ca/dp/B0HQ1R68H1", buyLabel: "Buy the eBook",
+        videoUrl: "https://youtu.be/7xyz7lXyviI",
+        desc: "Pip Bunny learns ways to notice big feelings, stay connected and ask for help, with Bunny Breaths and a Circle of Support." },
+      { name: "Calm Colouring Book", status: "coming-soon", buyUrl: "", desc: "Calming colouring pages for little hands." }
     ],
+    video: { id: "7xyz7lXyviI", title: "When Goodbyes Feel Hard | Pip's Brave Heart Adventures, Episode 1", url: "https://youtu.be/7xyz7lXyviI" },
     // Digital resources in development. Shown as "Coming soon" with a notify form.
     upcoming: [
       "Printable affirmation cards",

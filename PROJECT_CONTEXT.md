@@ -11,7 +11,7 @@ Direction (Nov 2026): an authentic holistic wellness, spiritual education, coach
 **Primary call to action:** Book Your Holistic Coaching Session.
 
 ### Business hierarchy (priority order)
-1. **Holistic Coaching & Energy Healing**: flagship. 90 min, $150 CAD plus applicable taxes. `/holistic-coaching/`
+1. **Holistic Coaching & Energy Healing**: flagship. 90 min, $150 CAD plus applicable taxes. `/holistic-coaching/`. Booked directly on Fresha.
 2. **Reiki Academy**: courses and training. `/wellness/education/`
 3. **Holistic Kids**: books, Pip & Friends characters, resources. `/wellness/holistic-kids/`
 4. **Mindful Living**: spiritual education, manifestation, mindfulness, self compassion, Self Care for Moms. `/wellness/self-care-for-moms/` and `wellness-resources.html` (dedicated hub planned, Phase 5)
@@ -28,6 +28,8 @@ Corporate HR consulting is not part of the growth strategy. Existing HR pages an
 * Relaxation massage is non RMT. Say so where massage is sold.
 * Public location: Oshawa, Ontario only. No street address on the website.
 * Owner style: no hyphens in body copy.
+* Founder credentials confirmed by owner: Reiki Master, Life Coach, educator. Not a Commissioner for Taking Affidavits (do not claim).
+* Homepage bio text is owner supplied (29 Nov 2026). Do not rewrite without approval.
 
 ## Technical architecture
 * Static HTML, CSS, JS. GitHub Pages from `main`, custom domain via `CNAME`. No build step.

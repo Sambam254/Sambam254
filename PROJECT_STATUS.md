@@ -12,6 +12,8 @@ Phases 0, 1 and 2 complete. Next: **Phase 3, Existing Asset Commercialization.**
 * **Phase 1:** new homepage (headline, tagline "Nurturing every stage of growth.", six pillar hierarchy, founder section), sitewide navigation, parent bar, footer, disclaimers and newsletter interests updated to the holistic brand. Education relabelled "Reiki Academy".
 * **Phase 2:** `/holistic-coaching/` flagship page ($150 CAD plus tax, 90 min) with session request form, FAQ and Service schema. Printable intake and consent form at `/holistic-coaching/intake-form/` and wellness action plan at `/holistic-coaching/wellness-plan/` (both noindex). Flagship banner on the wellness homepage. Spa (Fresha) and career (PayPal) pathways unchanged.
 
+* **29 Nov update:** flagship booking switched from request form to direct Fresha link; owner bio on homepage; Holistic Kids books live with Amazon links (paperback, Kindle, sample); YouTube Episode 1 embedded; YouTube in footer.
+
 ## Pending
 * Phase 3: Holistic Kids books and links, Mindful Living use of existing digital products, Etsy review.
 * Phase 4: Reiki Academy course architecture from Drive materials (Level 1 manual, Level 2 course, kids guides).
@@ -20,10 +22,8 @@ Phases 0, 1 and 2 complete. Next: **Phase 3, Existing Asset Commercialization.**
 * Phase 7: full testing, accessibility review, production approval.
 
 ## Blockers and owner actions
-* Add "Holistic Coaching & Energy Healing" (90 min, $150) as a Fresha service, then paste its link into `config.js` → `flagship.bookingUrl`. Until then, bookings arrive by request form.
-* Confirm founder bio wording on the homepage (`index.html`, `#founder`).
 * Pre merge checks in `docs/REDESIGN-REPORT.md` section 5 (career testimonials, Fresha address). Commissioner claims removed 29 Nov; Vampire Facial confirmed non invasive by owner.
-* Book purchase links for Holistic Kids titles.
+* Confirm whether Calm Colouring Book exists (currently Coming soon).
 
 ## Testing (last batch, 29 Nov)
 86 pages crawled: 0 broken internal links on new pages, 0 JS errors, 0 mobile overflow. Known: 2 `YOUR_AFFILIATE_LINK` placeholders in older blog posts.
