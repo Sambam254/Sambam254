@@ -1,7 +1,7 @@
 # PROJECT_STATUS
 
 Updated: 29 Nov 2026
-Branch: `website-redesign` · Pull request: https://github.com/Sambam254/Sambam254/pull/1 (draft) · Production (`main`): untouched
+Branch: `website-redesign` · PR #1 merged to `main` on 29 Nov 2026 (owner approved). **Live at onestoptherapyshop.com.** Continue new work on `website-redesign` and open a new PR for each release.
 
 ## Stage
 Phases 0, 1 and 2 complete. Next: **Phase 3, Existing Asset Commercialization.**
