@@ -18,7 +18,7 @@
   var NAV = {
     parent: [
       ['/holistic-coaching/', 'Holistic Coaching'], ['/wellness/education/', 'Reiki Academy'], ['/wellness/holistic-kids/', 'Holistic Kids'],
-      ['/wellness/self-care-for-moms/', 'Mindful Living'], ['/wellness/', 'Spa'], ['/career/', 'Career Coaching']
+      ['/mindful-living/', 'Mindful Living'], ['/wellness/', 'Spa'], ['/career/', 'Career Coaching']
     ],
     wellness: [
       ['/holistic-coaching/', 'Holistic Coaching'], ['/wellness/treatments/', 'Spa Treatments'], ['/wellness/education/', 'Reiki Academy'],
@@ -81,7 +81,7 @@
         '<div><h4>Holistic Wellness</h4><ul>' +
           '<li><a href="/holistic-coaching/">Holistic Coaching & Energy Healing</a></li><li><a href="/wellness/treatments/">Spa Treatments</a></li><li><a href="/wellness/packages/">Packages & Gift Cards</a></li>' +
           '<li><a href="/wellness/education/">Reiki Academy</a></li><li><a href="/wellness/shop/">Shop</a></li>' +
-          '<li><a href="/wellness/self-care-for-moms/">Mindful Living & Self Care for Moms</a></li><li><a href="/wellness-resources.html">Wellness Articles</a></li>' +
+          '<li><a href="/mindful-living/">Mindful Living</a></li><li><a href="/wellness/self-care-for-moms/">Self Care for Moms</a></li><li><a href="/wellness-resources.html">Wellness Articles</a></li>' +
           '<li><a href="' + esc(F.booking) + '"' + ext + '>Book on Fresha</a></li></ul></div>' +
         '<div><h4>Holistic Kids</h4><ul>' +
           '<li><a href="/wellness/holistic-kids/">Holistic Kids Home</a></li><li><a href="/wellness/holistic-kids/shop/">Kids Shop</a></li>' +
@@ -183,10 +183,16 @@
   var STATUS = { available: ['open', 'Available now'], waitlist: ['', 'Join the waitlist'], 'coming-soon': ['soon', 'Coming soon'] };
 
   R.courses = function (el) {
-    el.innerHTML = C.courses.filter(function (c) { return c.show !== false; }).map(function (c) {
+    var want = el.getAttribute('data-status');
+    el.innerHTML = C.courses.filter(function (c) {
+      if (c.show === false) return false;
+      if (want === 'available') return c.status === 'available';
+      if (want === 'future') return c.status !== 'available';
+      return true;
+    }).map(function (c) {
       var s = STATUS[c.status] || STATUS['coming-soon'];
       var cta = c.status === 'available' && c.enrollUrl
-        ? '<a class="btn btn-primary btn-sm" href="' + esc(c.enrollUrl) + '"' + ext + '>Enroll' + (c.price ? ' · ' + esc(c.price) : '') + '</a>'
+        ? '<p style="font-family:var(--serif);font-size:1.7rem;color:var(--espresso);margin-top:12px">' + esc(c.price) + ' <span class="small">CAD</span></p><a class="btn btn-primary btn-sm" href="' + esc(c.enrollUrl) + '"' + ext + '>Book on Fresha</a>'
         : '<a class="btn btn-ghost btn-sm" href="#waitlist" data-course="' + esc(c.name) + '">' + (c.status === 'waitlist' ? 'Join the waitlist' : 'Notify me') + '</a>';
       return '<div class="card course"><span class="chip ' + s[0] + '">' + s[1] + '</span><h3 style="margin-top:12px">' + esc(c.name) + '</h3>' +
         '<div class="meta">' + esc(c.format) + (c.prerequisite ? ' · Prerequisite: ' + esc(c.prerequisite) : '') + '</div><p>' + esc(c.summary) + '</p>' +
@@ -228,6 +234,19 @@
   };
 
   document.querySelectorAll('[data-render]').forEach(function (el) { var fn = R[el.getAttribute('data-render')]; if (fn) fn(el); });
+
+  /* ---------- Optional analytics: GA4 + click tracking for booking and purchase links ---------- */
+  var ga = C.analytics && C.analytics.ga4Id;
+  if (ga) {
+    var gs = document.createElement('script'); gs.async = true; gs.src = 'https://www.googletagmanager.com/gtag/js?id=' + encodeURIComponent(ga); document.head.appendChild(gs);
+    window.dataLayer = window.dataLayer || []; window.gtag = function () { dataLayer.push(arguments); };
+    gtag('js', new Date()); gtag('config', ga);
+  }
+  document.addEventListener('click', function (e) {
+    var a = e.target.closest && e.target.closest('a[href]'); if (!a || !window.gtag) return;
+    var h = a.href, kind = /fresha\./.test(h) ? 'booking_click' : /etsy\.com/.test(h) ? 'etsy_click' : /amazon\.|a\.co\//.test(h) ? 'book_click' : /paypal\./.test(h) ? 'paypal_click' : /youtu/.test(h) ? 'video_click' : null;
+    if (kind) gtag('event', kind, { link_url: h, link_text: (a.innerText || '').trim().slice(0, 80), page_path: location.pathname });
+  });
 
   /* ---------- Forms: set redirect back to the thank you page on this domain ---------- */
   document.querySelectorAll('form[data-osts-form]').forEach(function (f) {

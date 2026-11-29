@@ -9,6 +9,12 @@
   </url>
   <!-- Division homepages and Wellness & Spa (redesign, Nov 2026) -->
   <url>
+    <loc>https://onestoptherapyshop.com/mindful-living/</loc>
+    <lastmod>2026-11-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://onestoptherapyshop.com/holistic-coaching/</loc>
     <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
@@ -65,7 +71,7 @@
   </url>
   <url>
     <loc>https://onestoptherapyshop.com/wellness/education/</loc>
-    <lastmod>2026-11-28</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>

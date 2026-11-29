@@ -7,7 +7,7 @@
 | When My Feelings Go RED: Colouring & Self Soothing Activity Book (paperback, $14.99) | Amazon | https://www.amazon.ca/dp/B0HPZCN8ND · sample https://read.amazon.ca/sample/B0HPZCN8ND?clientId=share |
 | When Goodbyes Feel Hard (Holistic Kids Book 1, Kindle, $5.99) | Amazon | https://www.amazon.ca/dp/B0HQ1R68H1 |
 | Spa treatments | Fresha | https://www.fresha.com/a/one-stop-therapy-shop-oshawa-102-ritson-road-south-0re1cnhn/booking?allOffer=true |
-| Packages (VIP 60: 5 × 60 min massage, $300) | Fresha | `/packages` on the Fresha venue URL |
+| Packages (VIP 60: 5 × 60 min massage, $320 (website; owner changed 29 Nov)) | Fresha | `/packages` on the Fresha venue URL |
 | Gift cards | Fresha | `/gifts` on the Fresha venue URL |
 | Career services ($49 to $349) | PayPal | `/career/index.html` (`__ppLinks`), `resume-services.html` |
 | Career and HR templates | PayPal / order flow | `shop.html`, `bundles/`, `order-flow/` |

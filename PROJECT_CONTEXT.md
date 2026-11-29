@@ -12,9 +12,9 @@ Direction (Nov 2026): an authentic holistic wellness, spiritual education, coach
 
 ### Business hierarchy (priority order)
 1. **Holistic Coaching & Energy Healing**: flagship. 90 min, $150 CAD plus applicable taxes. `/holistic-coaching/`. Booked directly on Fresha.
-2. **Reiki Academy**: courses and training. `/wellness/education/`
+2. **Reiki Academy**: courses and training. `/wellness/education/`. Level 1 $220, Level 2 $250, Level 1 & 2 $440, booked on Fresha (https://l.fresha.com/0c4rtb9q6).
 3. **Holistic Kids**: books, Pip & Friends characters, resources. `/wellness/holistic-kids/`
-4. **Mindful Living**: spiritual education, manifestation, mindfulness, self compassion, Self Care for Moms. `/wellness/self-care-for-moms/` and `wellness-resources.html` (dedicated hub planned, Phase 5)
+4. **Mindful Living**: spiritual development, manifestation, mindfulness, gratitude, self compassion. `/mindful-living/`, with Self Care for Moms at `/wellness/self-care-for-moms/`
 5. **Wellness & Spa**: massage, facials, reflexology, Reiki sessions. `/wellness/`
 6. **Career Coaching**: individual career services and digital products. `/career/`
 
