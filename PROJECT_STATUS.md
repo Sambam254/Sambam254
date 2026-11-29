@@ -12,7 +12,7 @@ Phases 0, 1 and 2 complete. Next: **Phase 3, Existing Asset Commercialization.**
 * **Phase 1:** new homepage (headline, tagline "Nurturing every stage of growth.", six pillar hierarchy, founder section), sitewide navigation, parent bar, footer, disclaimers and newsletter interests updated to the holistic brand. Education relabelled "Reiki Academy".
 * **Phase 2:** `/holistic-coaching/` flagship page ($150 CAD plus tax, 90 min) with session request form, FAQ and Service schema. Printable intake and consent form at `/holistic-coaching/intake-form/` and wellness action plan at `/holistic-coaching/wellness-plan/` (both noindex). Flagship banner on the wellness homepage. Spa (Fresha) and career (PayPal) pathways unchanged.
 
-* **29 Nov update:** flagship booking switched from request form to direct Fresha link; owner bio on homepage; Holistic Kids books live with Amazon links (paperback, Kindle, sample); YouTube Episode 1 embedded; YouTube in footer.
+* **29 Nov update (PR #2, live):** flagship booking switched from request form to direct Fresha link; owner bio on homepage; Holistic Kids books live with Amazon links (paperback, Kindle, sample); YouTube Episode 1 embedded; YouTube in footer.
 
 ## Pending
 * Phase 3: Holistic Kids books and links, Mindful Living use of existing digital products, Etsy review.
