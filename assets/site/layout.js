@@ -17,24 +17,29 @@
   /* ---------- Header ---------- */
   var NAV = {
     parent: [
-      ['/career/', 'HR & Career Coaching'], ['/wellness/', 'Wellness & Spa'], ['/wellness/holistic-kids/', 'Holistic Kids'],
-      ['/wellness/shop/', 'Shop'], ['/about/samantha-russell.html', 'About']
+      ['/holistic-coaching/', 'Holistic Coaching'], ['/wellness/education/', 'Reiki Academy'], ['/wellness/holistic-kids/', 'Holistic Kids'],
+      ['/wellness/self-care-for-moms/', 'Mindful Living'], ['/wellness/', 'Spa'], ['/career/', 'Career Coaching']
     ],
     wellness: [
-      ['/wellness/treatments/', 'Spa Treatments'], ['/wellness/holistic-kids/', 'Holistic Kids'],
-      ['/wellness/education/', 'Reiki & Education'], ['/wellness/shop/', 'Shop'], ['/wellness/packages/', 'Packages & Gift Cards'],
+      ['/holistic-coaching/', 'Holistic Coaching'], ['/wellness/treatments/', 'Spa Treatments'], ['/wellness/education/', 'Reiki Academy'],
+      ['/wellness/holistic-kids/', 'Holistic Kids'], ['/wellness/shop/', 'Shop'], ['/wellness/packages/', 'Gift Cards'],
       ['/wellness/about/', 'About']
     ],
     kids: [
       ['/wellness/holistic-kids/', 'Holistic Kids'], ['/wellness/holistic-kids/#books', 'Books'], ['/wellness/holistic-kids/shop/', 'Shop'],
       ['/wellness/holistic-kids/#parents', 'Parents & Caregivers'], ['/wellness/holistic-kids/partnerships/', 'Partnerships'],
-      ['/wellness/', 'Wellness & Spa']
+      ['/', 'One Stop Therapy Shop']
     ]
   };
-  var SUB = { parent: 'Career & Wellness', wellness: 'Wellness & Spa', kids: 'Holistic Kids' };
+  var FL = C.flagship || {};
+  var flagHref = FL.bookingUrl || ((FL.page || '/holistic-coaching/') + '#book');
+  var flagExt = FL.bookingUrl ? ext : '';
+  var SUB = { parent: 'Holistic Wellness & Coaching', wellness: 'Wellness & Spa', kids: 'Holistic Kids' };
   var CTA = {
-    parent: '<a class="btn btn-primary btn-sm" href="/wellness/" >Book the Spa</a>',
-    wellness: '<a class="btn btn-primary btn-sm" href="' + esc(F.booking) + '"' + ext + ' data-track="book-nav">Book Now</a>',
+    parent: '<a class="btn btn-primary btn-sm" href="' + esc(flagHref) + '"' + flagExt + '>Book a Session</a>',
+    wellness: path.indexOf('/holistic-coaching/') === 0
+      ? '<a class="btn btn-primary btn-sm" href="' + esc(flagHref) + '"' + flagExt + '>Book a Session</a>'
+      : '<a class="btn btn-primary btn-sm" href="' + esc(F.booking) + '"' + ext + ' data-track="book-nav">Book Now</a>',
     kids: '<a class="btn btn-primary btn-sm" href="/wellness/holistic-kids/shop/">Shop Holistic Kids</a>'
   };
 
@@ -50,7 +55,7 @@
       '<a class="skip" href="#main">Skip to content</a>' +
       '<div class="parentbar"><div class="wrap">' +
         '<a class="home" href="/"><span aria-hidden="true">♛</span> <span class="pb-home-txt">One Stop Therapy Shop</span></a>' +
-        '<div><a href="/career/">HR & Career</a><a href="/wellness/"' + (div !== 'parent' ? ' class="on"' : '') + '>Wellness & Spa</a></div>' +
+        '<div><a href="/holistic-coaching/">Holistic Coaching</a><a href="/wellness/">Spa</a><a href="/career/">Career</a></div>' +
       '</div></div>' + promo +
       '<header class="hdr"><div class="wrap">' +
         '<a class="brand" href="' + (div === 'parent' ? '/' : div === 'kids' ? '/wellness/holistic-kids/' : '/wellness/') + '">' +
@@ -73,20 +78,20 @@
         '<div><h4>One Stop Therapy Shop</h4><p>' + esc(B.tagline) + '</p><p style="margin-top:10px">Serving clients since ' + B.founded + '. Wellness studio in ' + esc(B.city) + ', by appointment only. Career services available remotely across Canada.</p>' +
           '<p style="margin-top:14px"><a href="mailto:' + esc(B.email) + '">' + esc(B.email) + '</a><br><a href="' + esc(B.phoneLink) + '">' + esc(B.phone) + '</a></p>' +
           '<p style="margin-top:12px;display:flex;gap:14px;flex-wrap:wrap">' + soc.join('') + '</p></div>' +
-        '<div><h4>Wellness & Spa</h4><ul>' +
-          '<li><a href="/wellness/treatments/">Spa Treatments</a></li><li><a href="/wellness/packages/">Packages & Gift Cards</a></li>' +
-          '<li><a href="/wellness/education/">Reiki & Education</a></li><li><a href="/wellness/shop/">Shop</a></li>' +
-          '<li><a href="/wellness/self-care-for-moms/">Self Care for Moms</a></li><li><a href="/wellness-resources.html">Wellness Articles</a></li>' +
+        '<div><h4>Holistic Wellness</h4><ul>' +
+          '<li><a href="/holistic-coaching/">Holistic Coaching & Energy Healing</a></li><li><a href="/wellness/treatments/">Spa Treatments</a></li><li><a href="/wellness/packages/">Packages & Gift Cards</a></li>' +
+          '<li><a href="/wellness/education/">Reiki Academy</a></li><li><a href="/wellness/shop/">Shop</a></li>' +
+          '<li><a href="/wellness/self-care-for-moms/">Mindful Living & Self Care for Moms</a></li><li><a href="/wellness-resources.html">Wellness Articles</a></li>' +
           '<li><a href="' + esc(F.booking) + '"' + ext + '>Book on Fresha</a></li></ul></div>' +
         '<div><h4>Holistic Kids</h4><ul>' +
           '<li><a href="/wellness/holistic-kids/">Holistic Kids Home</a></li><li><a href="/wellness/holistic-kids/shop/">Kids Shop</a></li>' +
           '<li><a href="/wellness/holistic-kids/#books">Books</a></li><li><a href="/wellness/holistic-kids/partnerships/">Schools & Partners</a></li></ul></div>' +
-        '<div><h4>HR & Career</h4><ul>' +
+        '<div><h4>Career Coaching</h4><ul>' +
           '<li><a href="/career/">Career Coaching Home</a></li><li><a href="/resume-services.html">Resume Services</a></li>' +
           '<li><a href="/shop.html">Template Shop</a></li><li><a href="/career-resources.html">Career Resources</a></li>' +
           '<li><a href="/about/samantha-russell.html">About Samantha</a></li></ul></div>' +
       '</div>' +
-      '<p class="disclaimer">Relaxation massage services are non RMT and are not registered massage therapy. Wellness services, Reiki and Holistic Kids resources support relaxation and wellbeing and are not medical or psychological treatment.</p>' +
+      '<p class="disclaimer">Relaxation massage services are non RMT and are not registered massage therapy. Holistic coaching, energy healing, Reiki, card readings and Holistic Kids resources are offered as wellness education and personal development. They are not psychotherapy, counselling, or medical or psychological treatment, and do not replace care from a qualified professional.</p>' +
       '<div class="base"><span>© ' + new Date().getFullYear() + ' One Stop Therapy Shop. All rights reserved.</span>' +
         '<span><a href="/privacy-policy.html">Privacy Policy</a> · <a href="/terms.html">Terms</a> · <a href="/legal-resources.html">Other Resources</a></span></div>' +
       '</div></footer>';
@@ -101,6 +106,7 @@
   }
 
   /* ---------- Simple bindings ---------- */
+  document.querySelectorAll('[data-flagship]').forEach(function (a) { a.href = flagHref; if (FL.bookingUrl) { a.target = '_blank'; a.rel = 'noopener'; } });
   document.querySelectorAll('[data-fresha]').forEach(function (a) { a.href = freshaUrl(a.getAttribute('data-fresha')); a.target = '_blank'; a.rel = 'noopener'; });
   document.querySelectorAll('[data-bind]').forEach(function (el) {
     var k = el.getAttribute('data-bind');

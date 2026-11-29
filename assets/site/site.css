@@ -226,3 +226,19 @@ body.kids .eyebrow{color:var(--kid-berry)}
 .kids-strip h2,.kids-strip h3{font-family:var(--round);color:var(--kid-ink);font-weight:800}
 
 .thanks{min-height:60vh;display:flex;align-items:center}
+
+/* ===== Holistic brand (Nov 2026) ===== */
+body.parent{--accent:var(--gold);--bg:var(--ivory)}
+body.parent h1,body.parent h2,body.parent h3{color:var(--espresso)}
+.hero-spirit{background:radial-gradient(70% 90% at 85% 10%,rgba(184,149,90,.16) 0%,rgba(184,149,90,0) 60%),radial-gradient(90% 120% at 0% 100%,#f1e9dc 0%,var(--ivory) 55%)!important}
+.hero-spirit::before{content:"";position:absolute;right:-120px;top:-120px;width:420px;height:420px;border-radius:50%;border:1px solid rgba(184,149,90,.35);box-shadow:0 0 0 40px rgba(184,149,90,.05),0 0 0 90px rgba(184,149,90,.035);pointer-events:none}
+.hero-spirit h1{font-size:clamp(2.3rem,4.6vw,3.6rem)}
+.flagship-card{background:#fffdf9;border-color:var(--sand);box-shadow:var(--shadow)}
+.ticks{list-style:none;display:grid;gap:10px}
+.ticks li{position:relative;padding-left:28px;color:var(--ink)}
+.ticks li::before{content:"✦";position:absolute;left:0;top:0;color:var(--gold)}
+.pillar.feature{background:linear-gradient(160deg,#fffdf8,var(--linen));border-color:var(--sand)}
+.incs .inc{border-left:2px solid var(--gold);padding:4px 0 4px 18px}
+.incs .inc h4{font-family:var(--serif);font-size:1.3rem;color:var(--espresso);font-weight:600}
+.incs .inc p{color:var(--muted);font-size:.95rem}
+.step{display:inline-flex;width:38px;height:38px;border-radius:50%;align-items:center;justify-content:center;background:var(--espresso);color:#fff;font-weight:600;margin-bottom:12px}

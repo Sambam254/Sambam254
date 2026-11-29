@@ -19,7 +19,7 @@ window.OSTS = {
   business: {
     name: "One Stop Therapy Shop",
     shortName: "OSTS",
-    tagline: "Professional Growth. Personal Wellbeing.",
+    tagline: "Nurturing every stage of growth.",
     founded: 2017,
     owner: "Samantha Russell",
     city: "Oshawa, Ontario",            // Public location. No street address by design.
@@ -36,6 +36,18 @@ window.OSTS = {
       linkedin: "https://www.linkedin.com/in/samanthar-russell",
       etsy: "https://www.etsy.com/ca/shop/onestoptherapyshop"
     }
+  },
+
+  /* ---------- FLAGSHIP SERVICE ----------
+     bookingUrl: paste the Fresha link for this service once it is added on Fresha.
+     While it is empty, "Book" buttons go to the request form on /holistic-coaching/. */
+  flagship: {
+    name: "Holistic Coaching & Energy Healing",
+    duration: "90 minutes",
+    price: "$150",
+    priceNote: "CAD plus applicable taxes",
+    bookingUrl: "",
+    page: "/holistic-coaching/"
   },
 
   /* ---------- SITEWIDE PROMOTION BANNER ----------

@@ -2,5 +2,7 @@ User-agent: *
 Allow: /
 Disallow: /order-flow/
 Disallow: /form-structure.md
+Disallow: /holistic-coaching/intake-form/
+Disallow: /holistic-coaching/wellness-plan/
 
 Sitemap: https://onestoptherapyshop.com/sitemap.xml
