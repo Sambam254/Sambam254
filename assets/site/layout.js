@@ -72,7 +72,7 @@
   var footer = document.querySelector('[data-site="footer"]');
   if (footer) {
     var soc = [];
-    Object.keys(B.social).forEach(function (k) { if (B.social[k]) soc.push('<a href="' + esc(B.social[k]) + '"' + ext + '>' + k.charAt(0).toUpperCase() + k.slice(1) + '</a>'); });
+    Object.keys(B.social).forEach(function (k) { if (B.social[k]) soc.push('<a href="' + esc(B.social[k]) + '"' + ext + '>' + ({ youtube: 'YouTube', tiktok: 'TikTok', linkedin: 'LinkedIn' }[k] || k.charAt(0).toUpperCase() + k.slice(1)) + '</a>'); });
     footer.outerHTML =
       '<footer class="ftr"><div class="wrap"><div class="cols">' +
         '<div><h4>One Stop Therapy Shop</h4><p>' + esc(B.tagline) + '</p><p style="margin-top:10px">Serving clients since ' + B.founded + '. Wellness studio in ' + esc(B.city) + ', by appointment only. Career services available remotely across Canada.</p>' +
@@ -101,7 +101,8 @@
   if (div === 'wellness' && !body.hasAttribute('data-no-bookbar')) {
     var bar = document.createElement('div');
     bar.className = 'bookbar';
-    bar.innerHTML = '<a class="btn btn-primary" href="' + esc(F.booking) + '"' + ext + '>Book Now</a><a class="btn btn-ghost" href="' + esc(F.gifts) + '"' + ext + '>Gift Cards</a>';
+    var onFlag = path.indexOf('/holistic-coaching/') === 0;
+    bar.innerHTML = '<a class="btn btn-primary" href="' + esc(onFlag ? flagHref : F.booking) + '"' + (onFlag ? flagExt : ext) + '>' + (onFlag ? 'Book Your Session' : 'Book Now') + '</a><a class="btn btn-ghost" href="' + esc(F.gifts) + '"' + ext + '>Gift Cards</a>';
     body.appendChild(bar); body.classList.add('has-bookbar');
   }
 
@@ -201,10 +202,21 @@
   R.books = function (el) {
     el.innerHTML = C.kids.books.filter(function (b) { return b.show !== false; }).map(function (b) {
       var s = STATUS[b.status] || STATUS['coming-soon'];
-      var cta = b.status === 'available' && b.buyUrl ? '<a class="btn btn-primary btn-sm" href="' + esc(b.buyUrl) + '"' + ext + '>Buy the book</a>'
+      var cta = b.status === 'available' && b.buyUrl
+        ? '<a class="btn btn-primary btn-sm" href="' + esc(b.buyUrl) + '"' + ext + '>' + esc(b.buyLabel || 'Buy the book') + (b.price ? ' · ' + esc(b.price) : '') + '</a>' +
+          (b.sampleUrl ? ' <a class="btn btn-ghost btn-sm" href="' + esc(b.sampleUrl) + '"' + ext + '>Read a sample</a>' : '') +
+          (b.videoUrl ? ' <a class="btn btn-ghost btn-sm" href="' + esc(b.videoUrl) + '"' + ext + '>Watch on YouTube</a>' : '')
         : '<a class="btn btn-ghost btn-sm" href="#notify">Tell me when it’s out</a>';
-      return '<div class="card"><span class="chip ' + s[0] + '">' + s[1] + '</span><h3 style="margin-top:12px">' + esc(b.name) + '</h3><p>' + esc(b.desc) + '</p>' + cta + '</div>';
+      return '<div class="card"><span class="chip ' + s[0] + '">' + s[1] + '</span><h3 style="margin-top:12px">' + esc(b.name) + '</h3>' +
+        (b.format ? '<p class="small" style="margin-bottom:6px">' + esc(b.format) + '</p>' : '') + '<p>' + esc(b.desc) + '</p>' +
+        '<div style="display:flex;flex-wrap:wrap;gap:8px;margin-top:14px">' + cta + '</div></div>';
     }).join('');
+  };
+
+  R.video = function (el) {
+    var v = C.kids.video; if (!v) return;
+    el.innerHTML = '<div style="position:relative;padding-top:56.25%;border-radius:24px;overflow:hidden;box-shadow:var(--shadow)">' +
+      '<iframe src="https://www.youtube-nocookie.com/embed/' + esc(v.id) + '" title="' + esc(v.title) + '" loading="lazy" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture" allowfullscreen style="position:absolute;inset:0;width:100%;height:100%;border:0"></iframe></div>';
   };
 
   R.characters = function (el) {
