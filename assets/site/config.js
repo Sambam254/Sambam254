@@ -48,8 +48,14 @@ window.OSTS = {
     price: "$150",
     priceNote: "CAD plus applicable taxes",
     bookingUrl: "https://l.fresha.com/064dty916",
-    page: "/holistic-coaching/"
+    page: "/holistic-coaching/",
+    discoveryNote: "Free 15 minute discovery calls are available on Fresha."
   },
+
+  /* ---------- ANALYTICS (optional, free) ----------
+     Paste a Google Analytics 4 Measurement ID (looks like G-XXXXXXX) to start
+     tracking visits and clicks on Book, Buy and Etsy/Amazon buttons. Leave empty to disable. */
+  analytics: { ga4Id: "" },
 
   /* ---------- SITEWIDE PROMOTION BANNER ----------
      Set show: true to display a slim banner on wellness pages. */
@@ -276,18 +282,24 @@ window.OSTS = {
      status: available | waitlist | coming-soon
      When a course opens, change status to "available" and add enrollUrl and price. */
   courses: [
-    { name: "Reiki Level I", format: "Online, self paced", status: "waitlist", price: "", enrollUrl: "",
-      summary: "Foundations of Reiki: history, principles, hand positions and self practice.",
-      outcomes: ["The history and principles of Reiki", "Self Reiki practice", "Hand positions and session flow", "Grounding and daily practice"] },
-    { name: "Reiki Level II", format: "Online with live practice session", status: "waitlist", price: "", enrollUrl: "",
-      summary: "Deepen your practice and learn to offer sessions to others.", prerequisite: "Reiki Level I",
-      outcomes: ["Sessions for friends and family", "Distance Reiki concepts", "Session structure and client care", "Building a consistent practice"] },
-    { name: "Reiki Master", format: "Hybrid", status: "coming-soon", price: "", enrollUrl: "",
-      summary: "Advanced training for experienced practitioners.", prerequisite: "Reiki Level II",
-      outcomes: ["Advanced practice", "Teaching foundations"] },
+    { name: "Reiki Level 1 & 2 Private Training & Certification", format: "Private, in person · Oshawa studio", status: "available",
+      price: "$440", enrollUrl: "https://l.fresha.com/0c4rtb9q6", featured: true,
+      summary: "Complete Level 1 and Level 2 in focused, one on one training over two days, with hands on practice and guidance for setting up your own Reiki practice.",
+      outcomes: ["Level 1 and Level 2 Reiki training", "Attunements and certification", "Hands on practice with personal feedback", "Guidance for starting a Reiki business"] },
+    { name: "Reiki Level 1", format: "Private, in person · Oshawa studio", status: "available",
+      price: "$220", enrollUrl: "https://l.fresha.com/0c4rtb9q6",
+      summary: "The foundations of Reiki: core principles and gentle hands on techniques, with personal guidance.",
+      outcomes: ["Reiki history and principles", "Self Reiki practice", "Hand positions and session flow", "Grounding and daily practice"] },
+    { name: "Reiki Level 2", format: "Private, in person · Oshawa studio", status: "available",
+      price: "$250", enrollUrl: "https://l.fresha.com/0c4rtb9q6", prerequisite: "Reiki Level 1",
+      summary: "Deepen your practice one on one, with in depth guidance, attunement, certification and coaching to help you launch your own Reiki practice.",
+      outcomes: ["Level 2 attunement", "Certification", "Offering sessions to others", "Coaching to launch your practice"] },
+    { name: "Reiki Master Training", format: "Private, in person", status: "waitlist", price: "", enrollUrl: "", prerequisite: "Reiki Level 2",
+      summary: "Advanced training for experienced practitioners. Join the waitlist to hear when dates open." },
+    { name: "Online Reiki Courses", format: "Online, self paced", status: "coming-soon", price: "", enrollUrl: "",
+      summary: "Self paced online versions of Reiki Level 1 and Level 2 for students outside Durham Region." },
     { name: "Guided Meditation Library", format: "Digital audio", status: "coming-soon", price: "", enrollUrl: "",
-      summary: "Short guided meditations for rest, stress and sleep." },
-    { name: "Self Care for Moms Mini Course", format: "Online, self paced", status: "coming-soon", price: "", enrollUrl: "",
-      summary: "Simple, realistic self care routines for busy mothers." }
+      summary: "Short guided meditations for rest, stress and sleep." }
   ]
+
 };

@@ -1,36 +1,25 @@
-# One Stop Therapy Shop - AI Discovery File
+# One Stop Therapy Shop
 
-Site: One Stop Therapy Shop (OSTS), est. 2017
-Owner: Samantha Russell
-Location: Oshawa, Ontario, Canada
-Tagline: Professional Growth. Personal Wellbeing.
+> Holistic wellness, spiritual education and personal development practice in Oshawa, Ontario, Canada, serving Durham Region. Established 2017. Founder: Samantha Russell, Reiki Master, Life Coach and educator.
 
-One Stop Therapy Shop has two divisions.
+Tagline: Nurturing every stage of growth.
+Website: https://onestoptherapyshop.com/
+Email: onestoptherapyshop@gmail.com · Phone: 905-244-5513
+Location: private, appointment only studio in Oshawa, Ontario (street address shared on booking).
+Booking: Fresha. Products: Etsy and Amazon. Career services: PayPal.
 
-## Division 1: HR & Career Coaching (remote, Canada-wide)
-- Resume & Cover Letter (ATS optimized): $79 CAD
-- Career Bundle (resume, cover letter, LinkedIn): $99 CAD
-- LinkedIn Profile Optimization: $49 CAD
-- Interview Coaching: $149 CAD
-- Career Coaching Package: $349 CAD
-- HR and career templates
-Home: https://onestoptherapyshop.com/career/
-Resume services: https://onestoptherapyshop.com/resume-services.html
-Template shop: https://onestoptherapyshop.com/shop.html
+## Services (prices in CAD)
+- [Holistic Coaching & Energy Healing](https://onestoptherapyshop.com/holistic-coaching/): signature 90 minute session, $150 plus applicable taxes. Coaching, Reiki energy healing, guided visualization, mindfulness, intention setting, optional intuitive card reading, reflexology where appropriate, and a personalized wellness action plan. Wellness education and personal development, not psychotherapy or medical treatment. Free 15 minute discovery calls available. Book: https://l.fresha.com/064dty916
+- [Reiki Academy](https://onestoptherapyshop.com/wellness/education/): private, in person training with Reiki Master Samantha Russell. Reiki Level 1 $220, Reiki Level 2 $250, Reiki Level 1 & 2 Private Training & Certification $440. Book: https://l.fresha.com/0c4rtb9q6. Reiki Master training and online courses: waitlist.
+- [Spa treatments](https://onestoptherapyshop.com/wellness/treatments/): relaxation massage (non RMT) from $55, Indian head massage $55, reflexology from $65, Reiki from $60, facials from $55, spa combinations from $110. Gift cards and packages on Fresha.
+- [Career coaching](https://onestoptherapyshop.com/career/): resume and cover letter $79, career bundle $99, LinkedIn optimization $49, interview coaching $149, career coaching package $349. Remote across Canada.
 
-## Division 2: Wellness & Spa (private, appointment-only studio in Oshawa, Durham Region)
-- Relaxation massage (non RMT), Indian head massage, facials, reflexology, Reiki, spa combinations
-- Prepaid packages and gift cards (via Fresha)
-- Holistic Kids: Pip & Friends children's emotional literacy products
-- Self Care for Moms: Moon Mama collection
-- Reiki and wellness education (courses in development, waitlist open)
-Home: https://onestoptherapyshop.com/wellness/
-Treatment menu: https://onestoptherapyshop.com/wellness/treatments/
-Booking: https://www.fresha.com/a/one-stop-therapy-shop-oshawa-102-ritson-road-south-0re1cnhn
-Holistic Kids: https://onestoptherapyshop.com/wellness/holistic-kids/
-Shop: https://onestoptherapyshop.com/wellness/shop/
+## Holistic Kids
+- [Holistic Kids](https://onestoptherapyshop.com/wellness/holistic-kids/): children's emotional literacy and mindfulness resources featuring Pip the Bunny, Moss the Turtle, Lumi the Bee and Sunny the Bird.
+- Book: When My Feelings Go RED: Colouring & Self Soothing Activity Book (paperback, ages 4 to 10): https://www.amazon.ca/dp/B0HPZCN8ND
+- Book: When Goodbyes Feel Hard (Holistic Kids Book 1, Kindle): https://www.amazon.ca/dp/B0HQ1R68H1
+- Video series: Pip's Brave Heart Adventures on YouTube: https://www.youtube.com/@onestoptherapyshop9852
+- Merchandise: https://www.etsy.com/ca/shop/onestoptherapyshop
 
-## Contact
-Email: onestoptherapyshop@gmail.com
-Phone: 905-244-5513
-Website: https://onestoptherapyshop.com
+## Mindful Living
+- [Mindful Living](https://onestoptherapyshop.com/mindful-living/): spiritual development, manifestation, mindfulness, gratitude, self compassion. Printable workbooks, journals, ritual candles, and the Moon Mama Self Care for Moms collection.
