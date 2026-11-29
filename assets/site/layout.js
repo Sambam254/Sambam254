@@ -93,7 +93,7 @@
       '</div>' +
       '<p class="disclaimer">Relaxation massage services are non RMT and are not registered massage therapy. Holistic coaching, energy healing, Reiki, card readings and Holistic Kids resources are offered as wellness education and personal development. They are not psychotherapy, counselling, or medical or psychological treatment, and do not replace care from a qualified professional.</p>' +
       '<div class="base"><span>© ' + new Date().getFullYear() + ' One Stop Therapy Shop. All rights reserved.</span>' +
-        '<span><a href="/privacy-policy.html">Privacy Policy</a> · <a href="/terms.html">Terms</a> · <a href="/legal-resources.html">Other Resources</a></span></div>' +
+        '<span><a href="/privacy-policy.html">Privacy Policy</a> · <a href="/terms.html">Terms</a></span></div>' +
       '</div></footer>';
   }
 

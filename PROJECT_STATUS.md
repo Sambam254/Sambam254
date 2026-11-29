@@ -33,3 +33,5 @@ Phases 0, 1 and 2 complete, plus SEO, Google Business Profile and Search Console
 
 ## Testing (last batch, 29 Nov)
 86 pages crawled: 0 broken internal links on new pages, 0 JS errors, 0 mobile overflow. Known: 2 `YOUR_AFFILIATE_LINK` placeholders in older blog posts.
+
+* **29 Nov (PR #5):** Owner decision: removed SafeGround, Legal Document Support, Legal Resources Hub, Ontario Legal Kit bundle and its order page. Each URL is now a noindex redirect stub to the homepage; all links removed site wide; sitemap now 66 URLs. Family court blog posts kept but unlinked from menus. Still live and awaiting owner decision: 6 legal templates in `shop.html` and the Life Admin Bundle (includes the Legal Kit templates).
