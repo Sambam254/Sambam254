@@ -90,7 +90,7 @@ assets/site/site.css          Shared design system (colours, fonts, layout)
 assets/site/layout.js         Builds header, footer, menus and product grids from config.js
 thank-you.html                Form confirmation page
 blog/, bundles/, order-flow/, shop.html, resume-services.html, …   Existing pages, unchanged URLs
-legal-*.html, safeground*     Historical legal resource pages, preserved (see report)
+legal-*.html, safeground*     Removed 29 Nov 2026 (redirect stubs to homepage, noindex)
 docs/REDESIGN-REPORT.md       Audit, test results, open items and roadmap
 ```
 
