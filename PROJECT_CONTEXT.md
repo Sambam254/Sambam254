@@ -28,7 +28,7 @@ Corporate HR consulting is not part of the growth strategy. Existing HR pages an
 * Relaxation massage is non RMT. Say so where massage is sold.
 * Public location: Oshawa, Ontario only. No street address on the website.
 * Owner style: no hyphens in body copy.
-* Founder credentials confirmed by owner: Reiki Master, Life Coach, educator. Not a Commissioner for Taking Affidavits (do not claim).
+* Founder credentials confirmed by owner: Reiki Master (2017), Reiki Level 1 & 2, Life Coach, educator. Awards (owner stated, on Instagram): Fresha top spa in North America 2023, 2025, 2026; Canadian Choice Award 2026 finalist (Beauty Spas). Community giving: IPV fundraisers; donations to Luke's Place, Bethesda House, Pregnancy Help Centre. Founder story lives on `about/samantha-russell.html`. Not a Commissioner for Taking Affidavits (do not claim).
 * Homepage bio text is owner supplied (29 Nov 2026). Do not rewrite without approval.
 
 ## Technical architecture
