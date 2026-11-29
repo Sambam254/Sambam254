@@ -23,7 +23,6 @@ Phases 0, 1 and 2 complete. Next: **Phase 3, Existing Asset Commercialization.**
 
 ## Blockers and owner actions
 * Pre merge checks in `docs/REDESIGN-REPORT.md` section 5 (career testimonials, Fresha address). Commissioner claims removed 29 Nov; Vampire Facial confirmed non invasive by owner.
-* Confirm whether Calm Colouring Book exists (currently Coming soon).
 
 ## Testing (last batch, 29 Nov)
 86 pages crawled: 0 broken internal links on new pages, 0 JS errors, 0 mobile overflow. Known: 2 `YOUR_AFFILIATE_LINK` placeholders in older blog posts.

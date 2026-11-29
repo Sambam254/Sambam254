@@ -258,8 +258,7 @@ window.OSTS = {
         format: "Kindle eBook · Holistic Kids Book 1 · Ages 4 to 10", price: "$5.99",
         buyUrl: "https://www.amazon.ca/dp/B0HQ1R68H1", buyLabel: "Buy the eBook",
         videoUrl: "https://youtu.be/7xyz7lXyviI",
-        desc: "Pip Bunny learns ways to notice big feelings, stay connected and ask for help, with Bunny Breaths and a Circle of Support." },
-      { name: "Calm Colouring Book", status: "coming-soon", buyUrl: "", desc: "Calming colouring pages for little hands." }
+        desc: "Pip Bunny learns ways to notice big feelings, stay connected and ask for help, with Bunny Breaths and a Circle of Support." }
     ],
     video: { id: "7xyz7lXyviI", title: "When Goodbyes Feel Hard | Pip's Brave Heart Adventures, Episode 1", url: "https://youtu.be/7xyz7lXyviI" },
     // Digital resources in development. Shown as "Coming soon" with a notify form.

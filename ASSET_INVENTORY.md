@@ -27,7 +27,7 @@
 * Crown logo files: `assets/osts-hero-logo.png`, `assets/osts-circle-logo.png`.
 * Founder photo: `assets/samantha-russell.jpg`.
 * Holistic Kids characters: Pip the Bunny, Moss the Turtle, Lumi the Bee, Sunny the Bird (artwork files not yet in repo).
-* Books: When My Feelings Go RED (paperback, published Nov 2026) and When Goodbyes Feel Hard (Kindle). Calm Colouring Book unconfirmed, shown as Coming soon.
+* Books: When My Feelings Go RED (paperback, published Nov 2026) and When Goodbyes Feel Hard (Kindle). Calm Colouring Book does not exist (removed 29 Nov).
 * YouTube: https://www.youtube.com/@onestoptherapyshop9852 · Pip's Brave Heart Adventures Episode 1 (https://youtu.be/7xyz7lXyviI), embedded on Holistic Kids.
 * `assets/wellness-holistic-image.png` is AI generated. Not used as a studio photo.
 
