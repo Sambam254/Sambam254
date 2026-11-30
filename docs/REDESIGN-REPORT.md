@@ -98,7 +98,7 @@ Note: the order flow pages report `tailwind is not defined` only in the offline 
 1. **Career testimonials** (J.M., T.K., A.L. on `/career/` and `resume-services.html`). Confirm these are real clients who agreed to be quoted. If not, they must be removed.
 2. **Professional claims**: "hired hundreds of people", "5★ client rating" on career pages, and "Commissioner for Taking Affidavits" on `shop.html`. Confirm each is current and accurate, especially the commissioner credential.
 3. **Vampire Facial (PLLA Infusion)**. Confirm this treatment is within your scope of practice and permitted in your setting. The website uses a minimal, claim free description.
-4. **Public address**. Your Fresha profile and Fresha link show *102 Ritson Road South*. The website does not display it, but Fresha does. Decide whether to change what Fresha shows.
+4. **Public address**. Your Fresha profile shows a street address. The website does not display it. Decide whether to change what Fresha shows.
 
 ### Information needed to complete pages
 5. **Children's books**: publication status and buy links for *When My Feelings Go RED*, *Calm Colouring Book* and *When Goodbyes Feel Hard*. They show as "Coming soon" until updated in `config.js`.
