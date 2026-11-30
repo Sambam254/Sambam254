@@ -68,11 +68,11 @@ window.OSTS = {
 
   /* ---------- FRESHA (spa booking, packages, gift cards) ---------- */
   fresha: {
-    booking: "https://www.fresha.com/a/one-stop-therapy-shop-oshawa-102-ritson-road-south-0re1cnhn/booking?allOffer=true",
-    venue: "https://www.fresha.com/a/one-stop-therapy-shop-oshawa-102-ritson-road-south-0re1cnhn",
-    packages: "https://www.fresha.com/a/one-stop-therapy-shop-oshawa-102-ritson-road-south-0re1cnhn/packages",
-    gifts: "https://www.fresha.com/a/one-stop-therapy-shop-oshawa-102-ritson-road-south-0re1cnhn/gifts",
-    reviews: "https://www.fresha.com/a/one-stop-therapy-shop-oshawa-102-ritson-road-south-0re1cnhn#reviews",
+    booking: "https://l.fresha.com/0j40t7916",
+    venue: "https://l.fresha.com/0j40t7916",
+    packages: "https://l.fresha.com/084stc9t6",
+    gifts: "https://l.fresha.com/054zt09z6",
+    reviews: "https://l.fresha.com/0j40t7916",
     // Verified on Fresha 28 Nov 2026. Update when the numbers change.
     rating: "5.0",
     reviewCount: 176,
