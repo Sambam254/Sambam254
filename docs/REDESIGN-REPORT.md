@@ -109,7 +109,7 @@ Note: the order flow pages report `tailwind is not defined` only in the offline 
 10. **Fresha hours** show Mon to Fri 1:45 to 3:15 PM and Sat 10:00 to 11:45 AM. Confirm these are right. The website says "by appointment" and does not list hours.
 11. **Reiki course details**: curriculum, pricing, platform choice, and exact certificate wording.
 12. **Social media links** (Instagram, TikTok, Facebook) for `config.js`.
-13. **Email address**: the old README listed samantha.r.russell@outlook.com. The site uses onestoptherapyshop@gmail.com everywhere. Confirm that is correct.
+13. **Email address**: the site uses onestoptherapyshop@gmail.com everywhere (owner confirmed).
 14. **Affiliate placeholders**: `blog/building-your-village.html` and `blog/her-power-pack.html` contain `YOUR_AFFILIATE_LINK`, which is a broken button. Provide links or approve removal.
 15. **Legal and SafeGround pages**: preserved and still indexed. Decide whether to keep them indexed, move them, or noindex them.
 16. **Analytics**: no Google Analytics or Search Console tag was found in the repository. Share the verification code or access if you use them.
