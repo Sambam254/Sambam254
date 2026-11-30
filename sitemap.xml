@@ -150,11 +150,6 @@
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
-  <url>
-    <loc>https://onestoptherapyshop.com/bundles/life-admin-bundle.html</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
   <!-- Blog -->
   <url>
     <loc>https://onestoptherapyshop.com/blog/explain-career-gap-interview-2026.html</loc>
