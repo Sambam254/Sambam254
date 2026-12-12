@@ -89,7 +89,7 @@
         '<div><h4>Career Coaching</h4><ul>' +
           '<li><a href="/career/">Career Coaching Home</a></li><li><a href="/resume-services.html">Resume Services</a></li>' +
           '<li><a href="/shop.html">Template Shop</a></li><li><a href="/career-resources.html">Career Resources</a></li>' +
-          '<li><a href="/about/samantha-russell.html">About Samantha</a></li></ul></div>' +
+          '<li><a href="/about/samantha-russell.html">About Sam</a></li></ul></div>' +
       '</div>' +
       '<p class="disclaimer">Relaxation massage services are non RMT and are not registered massage therapy. Holistic coaching, energy healing, Reiki, card readings and Holistic Kids resources are offered as wellness education and personal development. They are not psychotherapy, counselling, or medical or psychological treatment, and do not replace care from a qualified professional.</p>' +
       '<div class="base"><span>© ' + new Date().getFullYear() + ' One Stop Therapy Shop. All rights reserved.</span>' +
