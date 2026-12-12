@@ -60,8 +60,8 @@ window.OSTS = {
   /* ---------- SITEWIDE PROMOTION BANNER ----------
      Set show: true to display a slim banner on wellness pages. */
   promo: {
-    show: false,
-    text: "Holiday gift cards are available now.",
+    show: true,
+    text: "Holiday gift cards are here. Delivered by email through Fresha, perfect for last minute gifts.",
     linkText: "Shop gift cards",
     link: "/wellness/packages/#gift-cards"
   },
