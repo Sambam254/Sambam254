@@ -270,6 +270,12 @@ window.OSTS = {
         videoUrl: "https://youtu.be/7xyz7lXyviI",
         desc: "Pip Bunny learns ways to notice big feelings, stay connected and ask for help, with Bunny Breaths and a Circle of Support." }
     ],
+    // Newest first. The first episode plays on the Holistic Kids page; the rest show as buttons.
+    episodes: [
+      { id: "Fo3BkbqrOUs", title: "Episode 3: Can I Play Too?" },
+      { id: "Y3Qjzco4nOI", title: "Episode 2: What If I Miss You?" },
+      { id: "7xyz7lXyviI", title: "Episode 1: When Goodbyes Feel Hard" }
+    ],
     video: { id: "7xyz7lXyviI", title: "When Goodbyes Feel Hard | Pip's Brave Heart Adventures, Episode 1", url: "https://youtu.be/7xyz7lXyviI" },
     // Digital resources in development. Shown as "Coming soon" with a notify form.
     upcoming: [

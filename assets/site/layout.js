@@ -220,9 +220,16 @@
   };
 
   R.video = function (el) {
-    var v = C.kids.video; if (!v) return;
-    el.innerHTML = '<div style="position:relative;padding-top:56.25%;border-radius:24px;overflow:hidden;box-shadow:var(--shadow)">' +
-      '<iframe src="https://www.youtube-nocookie.com/embed/' + esc(v.id) + '" title="' + esc(v.title) + '" loading="lazy" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture" allowfullscreen style="position:absolute;inset:0;width:100%;height:100%;border:0"></iframe></div>';
+    var eps = C.kids.episodes || (C.kids.video ? [C.kids.video] : []); if (!eps.length) return;
+    function frame(v) { return '<div style="position:relative;padding-top:56.25%;border-radius:24px;overflow:hidden;box-shadow:var(--shadow)">' +
+      '<iframe src="https://www.youtube-nocookie.com/embed/' + esc(v.id) + '" title="' + esc(v.title) + '" loading="lazy" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture" allowfullscreen style="position:absolute;inset:0;width:100%;height:100%;border:0"></iframe></div>'; }
+    el.innerHTML = '<div class="ep-frame">' + frame(eps[0]) + '</div>' + (eps.length > 1 ? '<div class="ep-list" style="display:flex;flex-wrap:wrap;gap:8px;margin-top:14px">' +
+      eps.map(function (v, i) { return '<button type="button" class="btn btn-ghost btn-sm" data-ep="' + i + '" aria-pressed="' + (i === 0) + '">' + esc(v.title) + '</button>'; }).join('') + '</div>' : '');
+    el.addEventListener('click', function (e) {
+      var b = e.target.closest('[data-ep]'); if (!b) return;
+      el.querySelector('.ep-frame').innerHTML = frame(eps[+b.getAttribute('data-ep')]);
+      el.querySelectorAll('[data-ep]').forEach(function (x) { x.setAttribute('aria-pressed', x === b); });
+    });
   };
 
   R.characters = function (el) {
