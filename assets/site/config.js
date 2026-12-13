@@ -266,7 +266,7 @@ window.OSTS = {
         desc: "Colouring pages, drawing prompts and gentle choices with Pip, Lumi, Moss and Sunny, plus pages for grown ups." },
       { name: "When Goodbyes Feel Hard: A Little Story for Big Feelings", status: "available",
         format: "Kindle eBook · Holistic Kids Book 1 · Ages 4 to 10", price: "$5.99",
-        buyUrl: "https://www.amazon.ca/dp/B0HQ1R68H1", buyLabel: "Buy the eBook",
+        buyUrl: "https://www.amazon.ca/dp/B0HQ1R68H1", buyLabel: "Buy on Amazon",
         videoUrl: "https://youtu.be/7xyz7lXyviI",
         desc: "Pip Bunny learns ways to notice big feelings, stay connected and ask for help, with Bunny Breaths and a Circle of Support." }
     ],
