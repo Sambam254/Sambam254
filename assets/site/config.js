@@ -151,6 +151,12 @@ window.OSTS = {
      To add a product, copy one block, paste it below, and change the details. */
   products: [
     // Holistic Kids
+    { collection: "kids", type: "Printables", name: "Calm Down Corner Printable Kit (Digital)", price: "$8.99", featured: true, digital: true,
+      url: "https://www.etsy.com/ca/listing/4639333756", image: "https://i.etsystatic.com/33782962/r/il/7fc6e1/9033688900/il_570xN.9033688900_6jns.jpg",
+      desc: "Pip's calm corner tools: feelings weather, body check, Bunny Breaths and more. Instant download, Letter and A4." },
+    { collection: "kids", type: "Printables", name: "Feelings Check In Chart (Digital)", price: "$4.49", featured: true, digital: true,
+      url: "https://www.etsy.com/ca/listing/4639341769", image: "https://i.etsystatic.com/33782962/r/il/b05c1f/9081499975/il_570xN.9081499975_5e0p.jpg",
+      desc: "Help little ones name how they feel with Pip. Instant download, print at home, Letter and A4." },
     { collection: "kids", type: "Merchandise", name: "Pip & Friends Kids Blanket", price: "$43.93", featured: true,
       url: "https://www.etsy.com/ca/listing/4607600820", image: "https://i.etsystatic.com/33782962/r/il/fbe081/8780571542/il_570xN.8780571542_2tt6.jpg",
       desc: "Big Feelings, Brave Hearts plush throw with Pip, Moss, Lumi and Sunny. Made for the calm corner." },
@@ -268,7 +274,6 @@ window.OSTS = {
     // Digital resources in development. Shown as "Coming soon" with a notify form.
     upcoming: [
       "Printable affirmation cards",
-      "Emotional literacy activity packs",
       "Children's guided breathing and meditation audio",
       "Mindfulness activity bundles for home and classroom",
       "Parent and child mindfulness workshops (online)",
