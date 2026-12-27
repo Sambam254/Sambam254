@@ -17,11 +17,11 @@
   /* ---------- Header ---------- */
   var NAV = {
     parent: [
-      ['/#personal-coaching', 'Coaching'], ['/career/', 'Career & Resumes'], ['/wellness/', 'Spa'], ['/wellness/packages/', 'Gift Cards'],
+      ['/#life-coaching', 'Life Coaching'], ['/career/', 'Career & Resumes'], ['/wellness/', 'Spa'], ['/wellness/packages/', 'Gift Cards'],
       ['/wellness/education/', 'Reiki Academy'], ['/wellness/holistic-kids/', 'Holistic Kids'], ['/mindful-living/', 'Shop']
     ],
     wellness: [
-      ['/#personal-coaching', 'Coaching'], ['/wellness/treatments/', 'Spa Treatments'], ['/wellness/education/', 'Reiki Academy'],
+      ['/#life-coaching', 'Coaching'], ['/wellness/treatments/', 'Spa Treatments'], ['/wellness/education/', 'Reiki Academy'],
       ['/wellness/holistic-kids/', 'Holistic Kids'], ['/wellness/shop/', 'Shop'], ['/wellness/packages/', 'Gift Cards'],
       ['/wellness/about/', 'About']
     ],
@@ -55,7 +55,7 @@
       '<a class="skip" href="#main">Skip to content</a>' +
       '<div class="parentbar"><div class="wrap">' +
         '<a class="home" href="/"><span aria-hidden="true">♛</span> <span class="pb-home-txt">One Stop Therapy Shop</span></a>' +
-        '<div><a href="/#personal-coaching">Coaching</a><a href="/wellness/">Spa</a><a href="/career/">Career</a></div>' +
+        '<div><a href="/#life-coaching">Coaching</a><a href="/wellness/">Spa</a><a href="/career/">Career</a></div>' +
       '</div></div>' + promo +
       '<header class="hdr"><div class="wrap">' +
         '<a class="brand" href="' + (div === 'parent' ? '/' : div === 'kids' ? '/wellness/holistic-kids/' : '/wellness/') + '">' +
@@ -79,7 +79,7 @@
           '<p style="margin-top:14px"><a href="mailto:' + esc(B.email) + '">' + esc(B.email) + '</a><br><a href="' + esc(B.phoneLink) + '">' + esc(B.phone) + '</a></p>' +
           '<p style="margin-top:12px;display:flex;gap:14px;flex-wrap:wrap">' + soc.join('') + '</p></div>' +
         '<div><h4>Coaching & Wellness</h4><ul>' +
-          '<li><a href="/#personal-coaching">Coaching with Sam</a></li><li><a href="/holistic-coaching/">Coaching & Reiki Session</a></li><li><a href="/wellness/treatments/">Spa Treatments</a></li><li><a href="/wellness/packages/">Packages & Gift Cards</a></li>' +
+          '<li><a href="/#life-coaching">Coaching with Sam</a></li><li><a href="/holistic-coaching/">Coaching & Reiki Session</a></li><li><a href="/wellness/treatments/">Spa Treatments</a></li><li><a href="/wellness/packages/">Packages & Gift Cards</a></li>' +
           '<li><a href="/wellness/education/">Reiki Academy</a></li><li><a href="/wellness/shop/">Shop</a></li>' +
           '<li><a href="/mindful-living/">Mindful Living</a></li><li><a href="/wellness/self-care-for-moms/">Self Care for Moms</a></li><li><a href="/wellness-resources.html">Wellness Articles</a></li>' +
           '<li><a href="' + esc(F.booking) + '"' + ext + '>Book on Fresha</a></li></ul></div>' +
