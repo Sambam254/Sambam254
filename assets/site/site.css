@@ -242,3 +242,6 @@ body.parent h1,body.parent h2,body.parent h3{color:var(--espresso)}
 .incs .inc h4{font-family:var(--serif);font-size:1.3rem;color:var(--espresso);font-weight:600}
 .incs .inc p{color:var(--muted);font-size:.95rem}
 .step{display:inline-flex;width:38px;height:38px;border-radius:50%;align-items:center;justify-content:center;background:var(--espresso);color:#fff;font-weight:600;margin-bottom:12px}
+
+/* Homepage menu has eight links: tighten it on smaller laptops */
+@media(min-width:1181px) and (max-width:1400px){body.parent .nav{gap:13px}body.parent .nav a{font-size:.82rem}}
