@@ -22,7 +22,7 @@
 <link rel="stylesheet" href="/assets/site/home.css?v=2">
 <script>
 /* Old homepage anchors (for example /#services) now live on the career homepage. */
-(function(){var h=location.hash.slice(1);var map=["about","services","resume","linkedin","interview","coaching","shop","blog","faq","contact","testimonials","home"];if(h&&map.indexOf(h)>-1){location.replace("/career/#"+h);}})();
+(function(){var h=location.hash.slice(1);var map=["about","services","resume","linkedin","interview","coaching","shop","blog","faq","contact","testimonials","home"];if(h&&map.indexOf(h)>-1){location.replace("/career/#"+h);}var go={resources:"/career-resources.html",career:"/career/",wellness:"/wellness/"};if(go[h]){location.replace(go[h]);}})();
 </script>
 <script type="application/ld+json">{
  "@context": "https://schema.org",
