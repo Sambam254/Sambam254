@@ -274,3 +274,20 @@ body.home .hdr .btn-primary{background:var(--brass);color:var(--deep)}
   .home .path{grid-template-columns:1fr;gap:24px}.home .coach .wrap.ways{grid-template-columns:1fr}
   .home .parents{grid-template-columns:1fr;gap:20px;margin:48px 24px 0;padding:28px 22px}
 }
+
+/* Full spa menu */
+.home .fullmenu{background:#fff;border-radius:6px;padding:52px 56px;margin-top:28px;border:1px solid var(--line)}
+.home .fmh{font-size:2.3rem;margin-bottom:26px}
+.home .fmcols{columns:2;column-gap:64px}.home .fmcols section{break-inside:avoid;margin-bottom:34px}
+.home .fmcols h4{font-family:var(--serif);font-weight:600;font-size:1.45rem;color:var(--accent);border-bottom:1px solid var(--accent);padding-bottom:8px}
+.home .fmcols ul{list-style:none}
+.home .fmcols li a{display:grid;grid-template-columns:1fr auto;gap:0 16px;padding:13px 0;text-decoration:none;color:inherit;border-bottom:1px solid var(--line)}
+.home .fmcols .n,.home .fmcols .p{font-weight:600;color:var(--deep)}.home .fmcols .p{text-align:right;white-space:nowrap}
+.home .fmcols .d{grid-column:2;grid-row:2;text-align:right;font-size:.86rem;color:var(--muted);white-space:nowrap}.home .fmcols .t{grid-column:1;grid-row:2;font-size:.9rem;color:var(--muted)}
+.home .fmcols li a:hover .n{text-decoration:underline;text-decoration-color:var(--brass);text-underline-offset:4px}
+.home .fullmenu .acts{margin-top:4px}
+.home .hero2 h1{font-size:clamp(2.4rem,4.4vw,3.7rem)!important;line-height:1.06}
+.home .coach .offer.best .price{font-size:2.1rem}
+@media(max-width:900px){.home .fullmenu{padding:30px 20px;margin-left:-8px;margin-right:-8px}.home .fmcols{columns:1}}
+.home h1,.home h2{text-wrap:balance}
+.home .fullmenu .acts{margin-top:28px;clear:both}

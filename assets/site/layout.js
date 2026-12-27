@@ -36,7 +36,7 @@
   var flagExt = FL.bookingUrl ? ext : '';
   var SUB = { parent: 'Coaching & Wellness', wellness: 'Wellness & Spa', kids: 'Holistic Kids' };
   var CTA = {
-    parent: '<a class="btn btn-primary btn-sm" href="' + esc(flagHref) + '"' + flagExt + ' data-track="call-nav">Book a Free Call</a>',
+    parent: '<a class="btn btn-primary btn-sm" href="' + esc(flagHref) + '"' + flagExt + ' data-track="call-nav">Free Consultation</a>',
     wellness: path.indexOf('/holistic-coaching/') === 0
       ? '<a class="btn btn-primary btn-sm" href="' + esc(flagHref) + '"' + flagExt + '>Book a Session</a>'
       : '<a class="btn btn-primary btn-sm" href="' + esc(F.booking) + '"' + ext + ' data-track="book-nav">Book Now</a>',

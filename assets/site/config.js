@@ -105,6 +105,10 @@ window.OSTS = {
       desc: "A hydrating facial using the Farmasi Aqua line, suited to all skin types and especially dry, dull or tired looking skin." },
     { category: "facials", name: "Express Facial", duration: "30 min", price: "$55",
       desc: "A quick refresh for your skin when time is short." },
+    { category: "facials", name: "Vampire Facial, PLLA Infusion", duration: "75 min", price: "$130",
+      desc: "An advanced facial with a PLLA infusion mask for radiance." },
+    { category: "facials", name: "Back Facial", duration: "60 min", price: "$80",
+      desc: "Cleansing, exfoliation and a nourishing mask for the skin on your back." },
     { category: "facials", name: "Booty Facial", duration: "60 min", price: "$85",
       desc: "A cleansing, exfoliating and hydrating skin treatment for the body." },
 
