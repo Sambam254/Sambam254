@@ -135,3 +135,31 @@ body.home .hdr .btn-primary{background:var(--brass);color:var(--deep)}
 .home .sig h2{font-size:clamp(2.3rem,3.7vw,3.1rem)}
 @media(max-width:900px){.home .needs>div{grid-template-columns:1fr}.home .opts{gap:20px}}
 .home .coach{padding-top:28px}.home .h-hero .wrap{padding-bottom:64px}
+
+/* Coaching services, career band, academy and kids */
+.home .intro{font-size:1.1rem;max-width:38em}.home .h-hero h1{font-size:clamp(2.6rem,4.3vw,3.8rem);line-height:1.05}
+.home .coach .intro{margin-top:14px}
+.home .services{list-style:none;margin-top:34px;border-top:1px solid rgba(207,213,223,.4)}
+.home .services li{display:grid;grid-template-columns:7fr 4fr;gap:32px;padding:26px 0;border-bottom:1px solid rgba(207,213,223,.4)}
+.home .services h3{color:var(--brass);font-size:2rem;line-height:1.1}
+.home .services .deal .price{margin:0;color:#fff}.home .services .deal .tlink{display:inline-block;margin-top:8px}
+.home .careers{background:#fff}
+.home .careers .wrap{display:grid;grid-template-columns:7fr 6fr;gap:72px;align-items:start}
+.home .careers h2{font-size:clamp(2.3rem,3.8vw,3.2rem);line-height:1.05;margin-bottom:28px}
+.home .careers .menu{justify-content:flex-start}.home .careers .menu li{padding:15px 0}.home .careers .menu p{margin:2px 0 0}.home .careers .menu h3{font-size:1.55rem}
+.home .inquire{background:var(--mist);border-top:4px solid var(--deep);padding:36px;display:grid;gap:16px}
+.home .inquire h3{font-size:1.8rem;line-height:1.1}
+.home .inquire input,.home .inquire select,.home .inquire textarea{border-radius:4px;background:#fff;width:100%;font-size:16px}
+.home .inquire button{border:0;cursor:pointer;font:600 1rem var(--sans)}
+.home .spa{background:var(--mist)}.home .spa .menu li{padding:18px 0}.home .say{background:#fff}
+.home .duo{display:grid;grid-template-columns:1fr 1fr}
+.home .duo .side{padding:88px max(24px,calc((100vw - 1160px)/2 + 24px));display:flex;align-items:center}
+.home .duo .academy{background:var(--deep);color:#d8dde6;padding-right:64px}.home .duo .kids{background:#ddeff6;padding-left:64px}
+.home .duo h2{font-size:clamp(2.3rem,3.6vw,3.1rem)}.home .duo .academy h2,.home .duo .academy .price{color:#fff}
+.home .duo .academy img{width:92px;mix-blend-mode:lighten;margin-bottom:14px}
+.home .duo .price{font-size:1.5rem;margin-top:16px}.home .hbtn-berry{background:#b33a5d;color:#fff}.home .hbtn-berry:hover{background:#992e4e}
+@media(max-width:900px){
+  .home .services li{grid-template-columns:1fr;gap:12px}
+  .home .careers .wrap,.home .duo{grid-template-columns:1fr;gap:44px}.home .duo{gap:0}
+  .home .duo .side,.home .duo .academy,.home .duo .kids{padding:64px 24px}.home .inquire{padding:28px 22px}
+}

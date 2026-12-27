@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Resume Writer &amp; Career Coach Canada | HR &amp; Career Coaching | One Stop Therapy Shop</title>
-  <meta name="description" content="Resume writing, LinkedIn optimization and interview coaching from an experienced recruiter. Remote across Canada. Resumes from $79 CAD.">
+  <title>Resume Writer &amp; Career Coach Oshawa | Remote Across Canada | One Stop Therapy Shop</title>
+  <meta name="description" content="Resume writer and career coach in Oshawa, Ontario. Resumes from $79, LinkedIn rewrites and interview coaching from an experienced recruiter. Serving Durham Region, the GTA and all of Canada.">
   <meta name="keywords" content="resume writer Oshawa, career coach Ontario, LinkedIn optimization Durham Region, HR professional Oshawa, ATS resume writer Canada, interview coaching Ontario, career services Oshawa">
   <meta name="author" content="Samantha Russell, OSTS">
   <meta name="geo.region" content="CA-ON">
@@ -18,7 +18,7 @@
   <meta name="twitter:description" content="ATS resumes, LinkedIn rewrites, interview coaching, delivered fast. Oshawa, Ontario.">
   <meta name="twitter:image" content="https://onestoptherapyshop.com/assets/samantha-russell.jpg">
   <meta property="og:title" content="HR Career Services | OSTS, Samantha Russell">
-  <meta property="og:description" content="Resume writing, LinkedIn optimization and interview coaching from an experienced recruiter. Remote across Canada. Resumes from $79 CAD.">
+  <meta property="og:description" content="Resume writer and career coach in Oshawa, Ontario. Resumes from $79, LinkedIn rewrites and interview coaching from an experienced recruiter. Serving Durham Region, the GTA and all of Canada.">
   <meta property="og:image" content="https://onestoptherapyshop.com/assets/samantha-russell.jpg">
   <meta property="og:url" content="https://onestoptherapyshop.com/career/">
   <meta property="og:type" content="website">
@@ -1051,9 +1051,16 @@ document.addEventListener('DOMContentLoaded', function() {
     fetch('https://formsubmit.co/ajax/onestoptherapyshop@gmail.com', {
       method:'POST', body:formData, headers:{'Accept':'application/json'}
     })
-    .then(function(r){return r.json();})
+    .then(function(r){ return r.json().then(function(d){ if(!r.ok || String(d.success)!=='true') throw new Error('not sent'); }); })
     .then(function(){ window.location.href = __currentPPUrl; })
-    .catch(function(){ window.location.href = __currentPPUrl; });
+    .catch(function(){
+      /* Never lose a lead silently: offer an email with everything they typed. */
+      var lines=[]; formData.forEach(function(v,k){ if(k.charAt(0)!=='_' && v) lines.push(k.replace(/_/g,' ')+': '+v); });
+      var box=document.getElementById('order-fail');
+      if(!box){ box=document.createElement('p'); box.id='order-fail'; box.setAttribute('role','alert'); box.style.cssText='font-size:.9rem;line-height:1.6;color:#0D1628;background:#fdf3e1;padding:14px;border-radius:8px;margin:0'; btn.parentNode.insertBefore(box,btn); }
+      box.innerHTML='Your details did not send. Please <a style="font-weight:700" href="mailto:onestoptherapyshop@gmail.com?subject='+encodeURIComponent('Order: '+document.getElementById('form-service').value)+'&body='+encodeURIComponent(lines.join('\n'))+'">email them to Sam</a>, then <a style="font-weight:700" href="'+__currentPPUrl+'">pay on PayPal</a>.';
+      btn.textContent='Try sending again'; btn.disabled=false;
+    });
   });
 });
 </script>

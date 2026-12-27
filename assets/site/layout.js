@@ -17,11 +17,11 @@
   /* ---------- Header ---------- */
   var NAV = {
     parent: [
-      ['/#personal-coaching', 'Coaching'], ['/career/', 'Career'], ['/holistic-coaching/', 'Coaching & Reiki'], ['/wellness/', 'Spa'], ['/wellness/packages/', 'Gift Cards'],
-      ['/wellness/education/', 'Reiki Academy'], ['/wellness/holistic-kids/', 'Holistic Kids'], ['/mindful-living/', 'Mindful Living']
+      ['/#personal-coaching', 'Coaching'], ['/career/', 'Career & Resumes'], ['/wellness/', 'Spa'], ['/wellness/packages/', 'Gift Cards'],
+      ['/wellness/education/', 'Reiki Academy'], ['/wellness/holistic-kids/', 'Holistic Kids'], ['/mindful-living/', 'Shop']
     ],
     wellness: [
-      ['/holistic-coaching/', 'Holistic Coaching'], ['/wellness/treatments/', 'Spa Treatments'], ['/wellness/education/', 'Reiki Academy'],
+      ['/#personal-coaching', 'Coaching'], ['/wellness/treatments/', 'Spa Treatments'], ['/wellness/education/', 'Reiki Academy'],
       ['/wellness/holistic-kids/', 'Holistic Kids'], ['/wellness/shop/', 'Shop'], ['/wellness/packages/', 'Gift Cards'],
       ['/wellness/about/', 'About']
     ],
@@ -55,7 +55,7 @@
       '<a class="skip" href="#main">Skip to content</a>' +
       '<div class="parentbar"><div class="wrap">' +
         '<a class="home" href="/"><span aria-hidden="true">♛</span> <span class="pb-home-txt">One Stop Therapy Shop</span></a>' +
-        '<div><a href="/holistic-coaching/">Holistic Coaching</a><a href="/wellness/">Spa</a><a href="/career/">Career</a></div>' +
+        '<div><a href="/#personal-coaching">Coaching</a><a href="/wellness/">Spa</a><a href="/career/">Career</a></div>' +
       '</div></div>' + promo +
       '<header class="hdr"><div class="wrap">' +
         '<a class="brand" href="' + (div === 'parent' ? '/' : div === 'kids' ? '/wellness/holistic-kids/' : '/wellness/') + '">' +
