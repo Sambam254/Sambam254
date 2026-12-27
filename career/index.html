@@ -720,13 +720,13 @@
         <span class="tag">Free Download &bull; No Credit Card &bull; Instant Access</span>
         <h3>Get the ATS Resume Checklist</h3>
         <div style="width:50px;height:3px;background:rgba(255,255,255,0.2);margin:12px 0 20px"></div>
-        <p>10 things every recruiter checks in the first 10 seconds, the insider list I give every career client before they apply anywhere. Instant access, no strings.</p>
+        <p>Ten checks to complete before you apply, from a human resources professional.</p>
         <p style="margin-top:12px;font-size:.82rem;color:rgba(255,255,255,0.5)">No spam. Unsubscribe anytime. Your info stays with me.</p>
       </div>
       <div>
-        <form class="magnet-form" action="https://formsubmit.co/onestoptherapyshop@gmail.com" method="POST">
+        <form class="magnet-form" id="magnet-form" data-lead data-next="/career/resume-checklist.html" action="https://formsubmit.co/onestoptherapyshop@gmail.com" method="POST">
           <input type="hidden" name="_subject" value="ATS Resume Checklist Request - OSTS">
-          <input type="hidden" name="_next" value="https://onestoptherapyshop.com/order-flow/success.html">
+          <input type="hidden" name="_next" value="https://onestoptherapyshop.com/career/resume-checklist.html">
           <input type="hidden" name="_captcha" value="false">
           <input type="text" name="name" placeholder="Your first name" required>
           <input type="email" name="email" placeholder="Your best email address" required>
@@ -818,9 +818,9 @@
       <div>
         <div class="card" style="box-shadow:var(--shadow-lg)">
           <h3 style="font-size:1.1rem;font-weight:700;color:var(--navy);margin-bottom:24px">Send a Message</h3>
-          <form action="https://formsubmit.co/onestoptherapyshop@gmail.com" method="POST" id="contact-form">
+          <form action="https://formsubmit.co/onestoptherapyshop@gmail.com" method="POST" id="contact-form" data-lead>
             <input type="hidden" name="_subject" value="New Inquiry - OSTS Career Services">
-            <input type="hidden" name="_next" value="https://onestoptherapyshop.com/order-flow/success.html">
+            <input type="hidden" name="_next" value="https://onestoptherapyshop.com/thank-you.html">
             <input type="hidden" name="_captcha" value="false">
             <div style="display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-bottom:16px">
               <div class="form-group">
@@ -1041,6 +1041,9 @@ function closeOrderModal() {
   document.body.style.overflow = '';
 }
 document.addEventListener('DOMContentLoaded', function() {
+  /* Homepage buttons open the right order form directly, for example /career/?order=bundle */
+  var want = {bundle:'Career Bundle',resume:'Resume + Cover Letter',linkedin:'LinkedIn Optimization',interview:'Interview Coaching',coaching:'Career Coaching (3 Sessions)'}[(location.search.match(/[?&]order=(\w+)/)||[])[1]];
+  if (want) openOrderModal(want);
   document.getElementById('order-modal').addEventListener('click', function(e){ if(e.target===this) closeOrderModal(); });
   document.getElementById('order-form').addEventListener('submit', function(e) {
     e.preventDefault();
@@ -1065,5 +1068,6 @@ document.addEventListener('DOMContentLoaded', function() {
 });
 </script>
 
+<script src="/assets/site/leads.js"></script>
 </body>
 </html>

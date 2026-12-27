@@ -291,3 +291,15 @@ body.home .hdr .btn-primary{background:var(--brass);color:var(--deep)}
 @media(max-width:900px){.home .fullmenu{padding:30px 20px;margin-left:-8px;margin-right:-8px}.home .fmcols{columns:1}}
 .home h1,.home h2{text-wrap:balance}
 .home .fullmenu .acts{margin-top:28px;clear:both}
+
+/* Checklist and lead messages */
+.home .map{background:var(--mist)}
+.home .careers .checklist{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center;background:var(--deep);color:#fff;border-radius:6px;padding:44px 48px;margin-top:40px;width:min(1112px,calc(100% - 48px));max-width:none}
+.home .checklist h3{font-size:2.1rem;color:#fff}.home .checklist p{color:rgba(255,255,255,.8)}
+.home .checklist form{display:grid;gap:10px}.home .checklist label{color:#fff}.home .careers .checklist form .consent{font-size:.86rem;color:rgba(255,255,255,.85)!important;font-weight:400}
+.home .checklist input[type=email]{width:100%;font-size:16px;border-radius:4px;background:#fff}
+.home .checklist button{border:0;cursor:pointer;font:600 1rem var(--sans)}
+.home .direct{margin-top:18px;overflow-wrap:anywhere}
+.lead-fail{background:#fdf3e1;color:#0D1628!important;padding:14px;border-radius:6px;font-size:.92rem;line-height:1.55}.lead-fail a{font-weight:700;color:#0D1628;text-decoration:underline}
+.lead-ok{font-size:1.1rem;line-height:1.6}
+@media(max-width:900px){.home .careers .checklist{grid-template-columns:1fr;gap:22px;padding:30px 22px}}
