@@ -73,10 +73,10 @@ window.OSTS = {
     packages: "https://l.fresha.com/084stc9t6",
     gifts: "https://l.fresha.com/054zt09z6",
     reviews: "https://l.fresha.com/0j40t7916",
-    // Verified on Fresha 28 Nov 2026. Update when the numbers change.
+    // Verified on Fresha 27 Dec 2026. Update when the numbers change.
     rating: "5.0",
-    reviewCount: 176,
-    verifiedOn: "November 2026"
+    reviewCount: 182,
+    verifiedOn: "December 2026"
   },
 
   /* ---------- CLIENT REVIEWS (verbatim from Fresha, first names and initial only) ---------- */

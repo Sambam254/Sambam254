@@ -124,3 +124,14 @@ body.home .hdr .btn-primary{background:var(--brass);color:var(--deep)}
 .home .h-hero .logo{-webkit-mask-image:radial-gradient(closest-side,#000 88%,transparent);mask-image:radial-gradient(ellipse 60% 75% at 50% 50%,#000 80%,transparent);-webkit-mask-image:radial-gradient(ellipse 60% 75% at 50% 50%,#000 80%,transparent)}
 @media(min-width:901px){.home .h-hero .wrap{grid-template-columns:6fr 7fr;gap:24px}.home .h-hero .logo{width:112%;max-width:none;margin-left:-4%}}
 .home .h-hero{overflow:hidden}
+
+/* Coaching options */
+.home .coach .lede{font-size:1.14rem;margin-top:14px;max-width:34em}
+.home .needs>div{padding:17px 0;grid-template-columns:3fr 7fr}
+.home .opts{display:grid;grid-template-columns:1fr 1fr;gap:32px;margin-top:30px}
+.home .coach .opts .price{margin:0;font-size:2.7rem;line-height:1}
+.home .coach .opts p+p{margin-top:8px}
+.home .where{margin-top:24px}.home .where b{color:#fff}
+.home .sig h2{font-size:clamp(2.3rem,3.7vw,3.1rem)}
+@media(max-width:900px){.home .needs>div{grid-template-columns:1fr}.home .opts{gap:20px}}
+.home .coach{padding-top:28px}.home .h-hero .wrap{padding-bottom:64px}

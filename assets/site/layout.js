@@ -17,7 +17,7 @@
   /* ---------- Header ---------- */
   var NAV = {
     parent: [
-      ['/holistic-coaching/', 'Signature Session'], ['/#personal-coaching', 'Coaching'], ['/wellness/', 'Spa'], ['/wellness/packages/', 'Gift Cards'], ['/career/', 'Career'],
+      ['/#personal-coaching', 'Coaching'], ['/career/', 'Career'], ['/holistic-coaching/', 'Coaching & Reiki'], ['/wellness/', 'Spa'], ['/wellness/packages/', 'Gift Cards'],
       ['/wellness/education/', 'Reiki Academy'], ['/wellness/holistic-kids/', 'Holistic Kids'], ['/mindful-living/', 'Mindful Living']
     ],
     wellness: [
@@ -78,8 +78,8 @@
         '<div><h4>One Stop Therapy Shop</h4><p>' + esc(B.tagline) + '</p><p style="margin-top:10px">Serving clients since ' + B.founded + '. Wellness studio in ' + esc(B.city) + ', by appointment only. Career services available remotely across Canada.</p>' +
           '<p style="margin-top:14px"><a href="mailto:' + esc(B.email) + '">' + esc(B.email) + '</a><br><a href="' + esc(B.phoneLink) + '">' + esc(B.phone) + '</a></p>' +
           '<p style="margin-top:12px;display:flex;gap:14px;flex-wrap:wrap">' + soc.join('') + '</p></div>' +
-        '<div><h4>Holistic Wellness</h4><ul>' +
-          '<li><a href="/holistic-coaching/">Holistic Coaching & Energy Healing</a></li><li><a href="/wellness/treatments/">Spa Treatments</a></li><li><a href="/wellness/packages/">Packages & Gift Cards</a></li>' +
+        '<div><h4>Coaching & Wellness</h4><ul>' +
+          '<li><a href="/#personal-coaching">Coaching with Sam</a></li><li><a href="/holistic-coaching/">Coaching & Reiki Session</a></li><li><a href="/wellness/treatments/">Spa Treatments</a></li><li><a href="/wellness/packages/">Packages & Gift Cards</a></li>' +
           '<li><a href="/wellness/education/">Reiki Academy</a></li><li><a href="/wellness/shop/">Shop</a></li>' +
           '<li><a href="/mindful-living/">Mindful Living</a></li><li><a href="/wellness/self-care-for-moms/">Self Care for Moms</a></li><li><a href="/wellness-resources.html">Wellness Articles</a></li>' +
           '<li><a href="' + esc(F.booking) + '"' + ext + '>Book on Fresha</a></li></ul></div>' +
