@@ -17,8 +17,8 @@
   /* ---------- Header ---------- */
   var NAV = {
     parent: [
-      ['/holistic-coaching/', 'Holistic Coaching'], ['/wellness/education/', 'Reiki Academy'], ['/wellness/holistic-kids/', 'Holistic Kids'],
-      ['/mindful-living/', 'Mindful Living'], ['/wellness/', 'Spa'], ['/career/', 'Career Coaching']
+      ['/#personal-coaching', 'Coaching'], ['/wellness/', 'Spa'], ['/career/', 'Career'], ['/holistic-coaching/', 'Energy Healing'],
+      ['/wellness/education/', 'Reiki Academy'], ['/wellness/holistic-kids/', 'Holistic Kids'], ['/mindful-living/', 'Mindful Living']
     ],
     wellness: [
       ['/holistic-coaching/', 'Holistic Coaching'], ['/wellness/treatments/', 'Spa Treatments'], ['/wellness/education/', 'Reiki Academy'],
@@ -34,9 +34,9 @@
   var FL = C.flagship || {};
   var flagHref = FL.bookingUrl || ((FL.page || '/holistic-coaching/') + '#book');
   var flagExt = FL.bookingUrl ? ext : '';
-  var SUB = { parent: 'Holistic Wellness & Coaching', wellness: 'Wellness & Spa', kids: 'Holistic Kids' };
+  var SUB = { parent: 'Coaching & Wellness', wellness: 'Wellness & Spa', kids: 'Holistic Kids' };
   var CTA = {
-    parent: '<a class="btn btn-primary btn-sm" href="' + esc(F.booking) + '"' + ext + ' data-track="book-nav">Book a Treatment</a>',
+    parent: '<a class="btn btn-primary btn-sm" href="' + esc(flagHref) + '"' + flagExt + ' data-track="call-nav">Book a Free Call</a>',
     wellness: path.indexOf('/holistic-coaching/') === 0
       ? '<a class="btn btn-primary btn-sm" href="' + esc(flagHref) + '"' + flagExt + '>Book a Session</a>'
       : '<a class="btn btn-primary btn-sm" href="' + esc(F.booking) + '"' + ext + ' data-track="book-nav">Book Now</a>',
