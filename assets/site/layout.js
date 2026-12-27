@@ -17,7 +17,7 @@
   /* ---------- Header ---------- */
   var NAV = {
     parent: [
-      ['/#personal-coaching', 'Coaching'], ['/wellness/', 'Spa'], ['/career/', 'Career'], ['/holistic-coaching/', 'Energy Healing'],
+      ['/holistic-coaching/', 'Signature Session'], ['/#personal-coaching', 'Coaching'], ['/wellness/', 'Spa'], ['/career/', 'Career'],
       ['/wellness/education/', 'Reiki Academy'], ['/wellness/holistic-kids/', 'Holistic Kids'], ['/mindful-living/', 'Mindful Living']
     ],
     wellness: [
