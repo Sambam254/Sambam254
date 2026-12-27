@@ -47,7 +47,8 @@ window.OSTS = {
     duration: "90 minutes",
     price: "$150",
     priceNote: "CAD plus applicable taxes",
-    bookingUrl: "https://l.fresha.com/064dty916",
+    bookingUrl: "https://www.fresha.com/a/one-stop-therapy-shop-oshawa-home-service-provider-mg4nfebg/booking?offerItems=sv%3A30561971&pId=129876",   // opens Fresha on the $150, 90 minute session
+    callUrl: "https://www.fresha.com/a/one-stop-therapy-shop-oshawa-home-service-provider-mg4nfebg/booking?offerItems=sv%3A30561892&pId=129876",      // opens Fresha on the free 15 minute call
     page: "/holistic-coaching/",
     discoveryNote: "Free 15 minute discovery calls are available on Fresha."
   },
